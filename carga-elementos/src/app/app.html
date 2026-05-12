@@ -1,0 +1,57 @@
+<div class="contenedor">
+
+  
+  <button
+    class="btn"
+    (click)="manejarBoton()"
+    [disabled]="estado === 'cargando'">
+
+    {{ tecnologias.length > 0 ? 'Borrar' : 'Cargar' }}
+
+  </button>
+
+  
+  <div
+    *ngIf="estado === 'pendiente'"
+    class="estado pendiente">
+
+     Pendiente...
+
+  </div>
+
+  
+  <div
+    *ngIf="estado === 'cargando'"
+    class="estado cargando">
+
+    <div class="spinner"></div>
+
+    Cargando información...
+
+  </div>
+
+  
+  <div
+    *ngIf="estado === 'exito'"
+    class="estado exito">
+
+     Datos cargados correctamente
+
+  </div>
+
+  
+  <div
+    class="lista"
+    *ngIf="tecnologias.length > 0">
+
+    <div
+      class="card"
+      *ngFor="let tecnologia of tecnologias">
+
+      <h3>{{ tecnologia }}</h3>
+
+    </div>
+
+  </div>
+
+</div>

@@ -1,0 +1,112 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.contenedor{
+  min-height: 100vh;
+  background: #f1f5f9;
+  padding: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.btn{
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: white;
+  border: none;
+  padding: 15px 35px;
+  border-radius: 14px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover{
+  transform: translateY(-2px);
+}
+
+.btn:disabled{
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.estado{
+  margin-top: 25px;
+  padding: 20px;
+  border-radius: 12px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.pendiente{
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.cargando{
+  background: #dbeafe;
+  color: #1d4ed8;
+
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.exito{
+  background: #dcfce7;
+  color: #166534;
+}
+
+.lista{
+  margin-top: 40px;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+
+  gap: 20px;
+}
+
+.card{
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  text-align: center;
+
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+
+  transition: 0.3s;
+}
+
+.card:hover{
+  transform: scale(1.03);
+}
+
+.card h3{
+  color: #1e3a8a;
+}
+
+.spinner{
+  width: 30px;
+  height: 30px;
+
+  border: 4px solid #93c5fd;
+  border-top: 4px solid #1d4ed8;
+
+  border-radius: 50%;
+
+  animation: girar 1s linear infinite;
+}
+
+@keyframes girar {
+
+  0%{
+    transform: rotate(0deg);
+  }
+
+  100%{
+    transform: rotate(360deg);
+  }
+
+}
